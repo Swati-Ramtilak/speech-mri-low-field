@@ -1,6 +1,6 @@
 # Speech MRI at 0.55T
 
-Code for evaluating whether the lower air–tissue off-resonance and longer T2* at 0.55 T with standard gradients permit long spiral readouts for dynamic mid-sagittal speech MRI, relative to 3 T with high-performance gradients [1].
+Code for evaluating whether the lower air–tissue off-resonance and longer T2* at 0.55 T with standard gradients (12 mT/m, 30 T/m/s) permit long spiral readouts for dynamic mid-sagittal speech MRI, relative to 3 T with high-performance gradients (45 mT/m, 200 T/m/s) [1].
 
 ## Repository structure
 
