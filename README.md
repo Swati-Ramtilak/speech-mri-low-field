@@ -15,7 +15,7 @@ speech-mri-low-field/
 
 ## Data
 
-The raw k-space data are on Figshare: **[doi:10.6084/m9.figshare.35297578](https://doi.org/10.6084/m9.figshare.35297578)** [2]
+The raw k-space data are on Figshare: **[doi:10.6084/m9.figshare.35297578](https://doi.org/10.6084/m9.figshare.35297578.v1)** [2]
 
 Download the data into a `Data/` folder in the repository root. Git ignores this folder. Each spiral `.mat` file contains:
 
@@ -62,6 +62,6 @@ If you use this code or data, please cite [1] and [2].
 
 [1] S. Ramtilak, U. Goerke, S.B. Fain, S. Priya, D. Meyer, J.H. Holmes, S.G. Lingala, "Long-readout spiral dynamic speech MRI on a commercial 0.55 T scanner with standard gradients: exploiting reduced air–tissue off-resonance", Magnetic Resonance in Medicine (in preparation).
 
-[2][2] S. Ramtilak, U. Goerke, S.B. Fain, S. Priya, D. Meyer, J.H. Holmes, S.G. Lingala, "Long-readout spiral dynamic speech MRI on a commercial 0.55 T scanner with standard gradients: exploiting reduced air–tissue off-resonance", Figshare, Dataset, 2026. doi:10.6084/m9.figshare.35297578
+[2] S. Ramtilak, U. Goerke, S.B. Fain, S. Priya, D. Meyer, J.H. Holmes, S.G. Lingala, "Long-readout spiral dynamic speech MRI on a commercial 0.55 T scanner with standard gradients: exploiting reduced air–tissue off-resonance", Figshare, Dataset, 2026. https://doi.org/10.6084/m9.figshare.35297578.v1
 
 [3] J. Kim, N. Kumar, S. Lee, S. Narayanan, "Enhanced airway-tissue boundary segmentation for real-time magnetic resonance imaging data", Proceedings of the 10th International Seminar on Speech Production (ISSP), Cologne, Germany, 2014.
