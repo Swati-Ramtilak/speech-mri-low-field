@@ -1,0 +1,15 @@
+# MRI data / large outputs
+*.dat
+*.mat
+*.h5
+*.nii
+*.nii.gz
+*.dcm
+data/
+results/
+
+# MATLAB / OS clutter
+*.asv
+*.m~
+.DS_Store
+Thumbs.db
