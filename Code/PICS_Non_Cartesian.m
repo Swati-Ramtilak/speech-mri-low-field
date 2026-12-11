@@ -19,7 +19,7 @@ admm_rho       = 0.1;
 niter          = 40;
 spiralsToDelete = 0;
 narms_full_sampling          = 11;                       
-narms_frame = floor(narms_full_sampling / 9);           %MODIFY -- acceleration factor
+narms_frame = floor(narms_full_sampling / 11);           %MODIFY -- acceleration factor
 
 for f = 1:length(inputfile)
     fname = fullfile(Data_path, inputfile(f).name);
